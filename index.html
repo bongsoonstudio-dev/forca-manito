@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SB FORÇA 신년회 마니또</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bongsoonstudio-dev.github.io/forca-manito/">
+<meta property="og:title" content="SB FORÇA 신년회 마니또">
+<meta property="og:description" content="1월 16일(토) 저녁 6시 30분 · 불당포차 · 내 마니또를 확인하세요">
+<meta property="og:image" content="https://bongsoonstudio-dev.github.io/forca-manito/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06152b">
+<link rel="icon" href="crest.png"><link rel="apple-touch-icon" href="crest.png">
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
+</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* 레이아웃: SB FORÇA 앱처럼 한 줄 모바일 화면. 경기 카드형 히어로 → 준비물 카드 2장 → 쿼터별 진행 */
+:root{
+  --bg:#06152b; --bg-out:#030b18; --card:#0d2343; --card2:#12305a;
+  --line:rgba(169,213,232,.13); --line2:rgba(169,213,232,.22);
+  --ice:#a9d5e8; --ice2:#d6edf7; --txt:#f2f6fa; --sub:#b7c6d8; --mut:#7f95b0;
+  --red:#f2545b; --amber:#f5b841; --green:#5bd39a;
+  --en:"Montserrat","Pretendard","Noto Sans KR",sans-serif;
+  --ko:"Pretendard","Noto Sans KR",-apple-system,"Apple SD Gothic Neo",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg-out);color:var(--txt);font-family:var(--ko);-webkit-font-smoothing:antialiased;margin:0}
+.app{max-width:480px;margin:0 auto;background:var(--bg);min-height:100vh;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px 48px;}
+.en{font-family:var(--en)}
+
+/* 상단 */
+.hdr{display:flex;align-items:center;gap:10px;margin:2px 0 16px}
+.hdr img{width:34px;height:40px;object-fit:contain}
+.hdr h2{flex:1;margin:0;font-size:20px;font-weight:800;letter-spacing:.2px}
+.beta{border:1px solid var(--line2);color:var(--mut);border-radius:6px;padding:2px 7px;font-size:12px;font-weight:700;letter-spacing:.4px}
+
+/* 경기 카드형 히어로 */
+.hero{position:relative;overflow:hidden;border:1px solid var(--line2);border-radius:22px;padding:18px;
+  background:radial-gradient(120% 90% at 100% 0,rgba(169,213,232,.22),transparent 55%),linear-gradient(160deg,#123158,#0a1f3d 60%)}
+.hero .wm{position:absolute;right:-26px;bottom:-30px;width:150px;opacity:.09;filter:grayscale(1) brightness(2);pointer-events:none}
+.hero .crest-big{position:absolute;top:14px;right:14px;width:64px;height:76px;object-fit:contain;filter:drop-shadow(0 6px 12px rgba(0,0,0,.35))}
+.tags{display:flex;gap:6px;flex-wrap:wrap;padding-right:76px}
+.tag{display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.2px;white-space:nowrap;
+  color:var(--ice);background:rgba(169,213,232,.12)}
+.tag.red{color:#ff8a8f;background:rgba(242,84,91,.15)}
+.tag.amber{color:var(--amber);background:rgba(245,184,65,.15)}
+.tag.green{color:var(--green);background:rgba(91,211,154,.14)}
+.vs{display:flex;align-items:center;gap:12px;margin:14px 0 4px}
+.vs .side{font-size:28px;font-weight:900;letter-spacing:-.4px}
+.vs .x{font-family:var(--en);font-weight:900;font-size:14px;color:var(--mut);letter-spacing:1px}
+.vs .q{color:var(--ice)}
+.meta{display:grid;gap:4px;margin-top:8px;color:var(--sub);font-size:14px}
+.meta span{display:flex;align-items:center;gap:7px}
+.meta svg{width:15px;height:15px;flex:none;opacity:.75}
+.meta b{color:var(--txt);font-weight:700}
+
+/* 섹션 */
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin:24px 0 12px}
+.sec h3{margin:0;font-size:16px;font-weight:800}
+.sec .more{color:var(--mut);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.card+.card{margin-top:12px}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.num{font-family:var(--en);font-weight:900;font-size:13px;color:var(--mut);letter-spacing:1px}
+.ttl{margin:10px 0 4px;font-size:21px;font-weight:800;letter-spacing:-.2px;text-wrap:balance}
+.cap{color:var(--mut);font-size:13px;word-break:keep-all;margin:0}
+.rules{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.rules li{display:flex;gap:8px;font-size:14px;color:var(--sub);line-height:1.5;word-break:keep-all}
+.rules li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--ice);margin-top:8px}
+.rules b{color:var(--txt)}
+
+/* 메모 미리보기 */
+.memo{margin-top:14px;border-radius:14px;background:var(--card2);border:1px dashed var(--line2);padding:14px 16px}
+.memo .to{font-size:12px;font-weight:700;color:var(--ice);letter-spacing:.4px}
+.memo p{margin:6px 0 0;font-size:16px;font-weight:500;line-height:1.55;word-break:keep-all}
+.memo .from{display:block;text-align:right;margin-top:8px;font-size:12px;color:var(--mut)}
+.btn{display:flex;width:100%;min-height:50px;margin-top:10px;align-items:center;justify-content:center;gap:8px;padding:0 16px;
+  border-radius:14px;border:1px solid var(--line2);background:transparent;color:var(--txt);font:inherit;font-size:15px;font-weight:800;cursor:pointer;
+  transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px}
+:where(button,input):focus-visible{outline:2px solid var(--ice);outline-offset:2px}
+
+/* 쓸데없음 지수 */
+.checks{display:grid;gap:8px;margin-top:14px}
+.chk{display:flex;align-items:center;gap:10px;padding:12px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer;font-size:14px;color:var(--sub);word-break:keep-all;transition:background .15s}
+.chk input{position:absolute;opacity:0;width:1px;height:1px}
+.chk .box{flex:none;width:22px;height:22px;border-radius:7px;border:2px solid var(--mut);display:grid;place-items:center}
+.chk .box svg{width:14px;height:14px;opacity:0}
+.chk:has(input:checked){background:rgba(169,213,232,.10);border-color:var(--line2);color:var(--txt)}
+.chk input:checked+.box{background:var(--ice);border-color:var(--ice)}
+.chk input:checked+.box svg{opacity:1}
+.chk input:focus-visible+.box{outline:2px solid var(--ice);outline-offset:2px}
+.score{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}
+.score .pct{font-family:var(--en);font-weight:900;font-size:28px;font-variant-numeric:tabular-nums;color:var(--ice)}
+.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;width:0;background:var(--ice);transition:width .35s cubic-bezier(.23,1,.32,1)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{font-size:13px;color:var(--sub);padding:6px 10px;border-radius:99px;background:rgba(255,255,255,.06)}
+.sub-h{margin:16px 0 0;font-size:13px;font-weight:700;color:var(--mut)}
+
+/* 쿼터 진행 */
+.qs{display:grid;gap:8px}
+.q{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.q .qn{flex:none;width:44px;height:44px;border-radius:12px;background:var(--card2);display:grid;place-items:center;font-family:var(--en);font-weight:900;font-size:14px;color:var(--ice)}
+.q b{display:block;font-size:15px;font-weight:800}
+.q span{display:block;font-size:13px;color:var(--mut);margin-top:2px;word-break:keep-all}
+.q.mvp .qn{background:var(--amber);color:#2a1d00}
+.q.mvp{border-color:rgba(245,184,65,.35)}
+.prize{font-style:normal;display:inline-block;vertical-align:2px;margin-left:6px;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:700;color:var(--amber);background:rgba(245,184,65,.15)}
+
+/* 내 마니또 확인 */
+.reveal{margin-bottom:16px;border:1px solid rgba(245,184,65,.4);border-radius:22px;padding:18px;
+  background:radial-gradient(120% 90% at 0 0,rgba(245,184,65,.16),transparent 55%),var(--card)}
+.rv-hi{margin:12px 0 10px;font-size:17px;font-weight:700;color:var(--sub)}
+.rv-hi b{color:var(--txt);font-weight:900}
+.rv-card{min-height:96px;border-radius:16px;border:1px dashed var(--line2);background:var(--card2);display:grid;place-items:center;margin-bottom:10px}
+.rv-btn{width:100%;height:96px;border:0;border-radius:16px;background:transparent;color:var(--amber);font:inherit;font-size:16px;font-weight:800;cursor:pointer}
+.rv-name{font-size:34px;font-weight:900;letter-spacing:-.5px;color:var(--ice);animation:pop .45s cubic-bezier(.23,1,.32,1)}
+@keyframes pop{from{transform:scale(.6);opacity:.2}to{transform:none;opacity:1}}
+
+/* 내 이름 입력 */
+.find-row{display:flex;gap:8px;align-items:stretch}
+.find-row .inp{margin-top:8px;flex:1;min-width:0;min-height:50px;font-size:16px}
+.find-row .btn{width:auto;flex:none;padding:0 20px;margin-top:8px}
+.names{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.nm{min-height:48px;padding:0 8px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--txt);font:inherit;font-size:15px;font-weight:800;cursor:pointer;overflow-wrap:anywhere;transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.nm:active{transform:scale(.97)}
+.nm.me{background:var(--ice);color:var(--bg);border-color:var(--ice)}
+.empty{margin:14px 0 0;padding:22px 12px;text-align:center;color:var(--sub);font-size:14px;border-radius:14px;background:rgba(255,255,255,.03)}
+
+/* 뽑기 */
+.inp{display:block;width:100%;margin-top:8px;padding:12px 14px;border-radius:14px;border:1px solid var(--line2);background:var(--card2);color:var(--txt);font:inherit;font-size:15px;line-height:1.6;resize:vertical}
+.inp::placeholder{color:var(--mut)}
+.btn.pri{background:var(--ice);color:var(--bg);border-color:var(--ice)}
+.err{margin:8px 0 0;font-size:13px;font-weight:700;color:#ff8a8f}
+.links{display:grid;gap:8px;margin-top:10px}
+.lk{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.lk b{flex:1;min-width:0;font-size:15px;overflow-wrap:anywhere}
+.lk button{flex:none;min-height:38px;padding:0 14px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--txt);font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.lk button.done{background:rgba(91,211,154,.14);color:var(--green);border-color:transparent}
+.lk input{flex-basis:100%;min-width:0;padding:8px 10px;border-radius:8px;border:1px solid var(--line2);background:var(--bg);color:var(--sub);font-size:12px}
+.lk{flex-wrap:wrap}
+
+.foot{margin-top:24px;text-align:center;color:var(--mut);font-size:12px}
+.foot .en{letter-spacing:1.5px;font-weight:800}
+@media (prefers-reduced-motion:reduce){.bar i,.btn{transition:none}}
+</style>
+
+<div class="app">
+  <header class="hdr">
+    <img src="crest.png" alt="SB FORÇA 엠블럼">
+    <h2 class="en">SB FORÇA</h2>
+    <span class="beta">신년 회식</span>
+  </header>
+
+  <section class="reveal" id="reveal" hidden>
+    <span class="tag amber">내 마니또 확인</span>
+    <p class="rv-hi"><b id="rvGiver"></b>님의 마니또는</p>
+    <div class="rv-card">
+      <button class="rv-btn" id="rvBtn" type="button">눌러서 확인하기</button>
+      <div class="rv-name" id="rvName" hidden></div>
+    </div>
+    <p class="cap">다른 사람한테는 비밀이에요. 회식 날까지 몰래 챙겨 주세요.</p>
+    <button class="btn" id="notMe" type="button">내 이름이 아니에요</button>
+  </section>
+
+  <section class="hero">
+    <img class="wm" src="crest.png" alt="">
+    <img class="crest-big" src="crest.png" alt="">
+    <div class="tags"><span class="tag red">마니또 매치</span><span class="tag green en" id="dday">D-DAY</span></div>
+    <div class="vs"><span class="side">나</span><span class="x">VS</span><span class="side q">???</span></div>
+    <p class="cap" style="color:var(--sub)">내 마니또는 회식 날까지 비밀이에요.</p>
+    <div class="meta">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><b>2027년 1월 16일 (토) 저녁 6시 30분</b></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><b>불당포차</b></span>
+      <span style="padding-left:22px">충청남도 천안시 서북구 불당1길 54</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1.5S9 8 12 8zm0 0c2-4 6-4 6-1.5S15 8 12 8z"/></svg>준비물 <b>&nbsp;한마디 + 쓸데없는 선물</b></span>
+    </div>
+  </section>
+
+  <div class="sec"><h3>준비물</h3><span class="more">2개</span></div>
+
+  <article class="card">
+    <div class="card-top"><span class="tag">준비물 1</span><span class="num">01</span></div>
+    <h4 class="ttl">마니또에게 한마디</h4>
+    <p class="cap">가볍게 한두 줄이면 충분해요.</p>
+    <ul class="rules">
+      <li><span><b>메모장, 포스트잇, 휴대폰 메모</b> 다 괜찮아요</span></li>
+      <li><span>내 이름은 쓰지 마세요. 누가 썼는지 맞혀 봐요</span></li>
+    </ul>
+    <div class="memo" aria-live="polite">
+      <span class="to">TO. 나의 마니또</span>
+      <p id="memoText">지난 시즌 내 패스 다 받아줘서 고마워요. 올해는 골로 갚을게요.</p>
+      <span class="from">비밀</span>
+    </div>
+    <button class="btn" id="nextMemo" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg>
+      다른 예시 보기
+    </button>
+  </article>
+
+  <article class="card">
+    <div class="card-top"><span class="tag amber">준비물 2</span><span class="num">02</span></div>
+    <h4 class="ttl">세상 제일 쓸데없는 선물</h4>
+    <p class="cap">받자마자 "이걸… 왜?" 소리가 나오면 성공이에요.</p>
+    <ul class="rules">
+      <li><span>가격은 <b>1만 원 이하</b>로 부담 없이. <b>비쌀수록 감점</b>이에요</span></li>
+      <li><span>포장해서 오면 공개할 때 더 재밌어요</span></li>
+      <li><span>제일 쓸데없는 선물엔 <b>MVP 상품</b>이 있어요</span></li>
+    </ul>
+
+    <p class="sub-h">내 선물 쓸데없음 지수 재 보기</p>
+    <div class="checks" id="checks">
+      <label class="chk"><input type="checkbox" id="c1"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#06152b" stroke-width="3.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>받는 순간 "이걸 어디다 써?" 소리가 나와요</label>
+      <label class="chk"><input type="checkbox" id="c2"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#06152b" stroke-width="3.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>어디에 둘지 3초 안에 못 정해요</label>
+      <label class="chk"><input type="checkbox" id="c3"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#06152b" stroke-width="3.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>설명을 들어도 왜 필요한지 모르겠어요</label>
+      <label class="chk"><input type="checkbox" id="c4"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#06152b" stroke-width="3.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>평생 한 번 쓸까 말까 해요</label>
+      <label class="chk"><input type="checkbox" id="c5"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#06152b" stroke-width="3.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>그래도 보면 웃음이 나요 (제일 중요)</label>
+    </div>
+    <div class="score"><span class="tag" id="verdict">아직 너무 쓸모 있어요</span><span class="pct" id="pct">0%</span></div>
+    <div class="bar" role="progressbar" aria-label="쓸데없음 지수" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barWrap"><i id="bar"></i></div>
+
+    <p class="sub-h">예시</p>
+    <div class="chips">
+      <span>심판용 옐로카드 (가짜)</span><span>한 짝만 있는 축구 양말</span><span>손가락 축구 골대</span><span>한겨울 휴대용 선풍기</span><span>바나나 전용 케이스</span><span>말 따라 하는 앵무새 인형</span>
+    </div>
+  </article>
+
+  <div class="sec"><h3>회식 날 진행</h3><span class="more">3쿼터</span></div>
+  <div class="qs">
+    <div class="q"><span class="qn">1Q</span><div><b>선물 모으기</b><span>도착하면 포장한 선물과 메모를 같이 내요</span></div></div>
+    <div class="q"><span class="qn">2Q</span><div><b>마니또 공개</b><span>한 명씩 메모 읽고, 내 마니또가 누군지 맞혀 봐요</span></div></div>
+    <div class="q mvp"><span class="qn">MVP</span><div><b>쓸데없는 선물 MVP <em class="prize">상품 있음</em></b><span>제일 쓸데없는 선물을 다 같이 뽑고, MVP에겐 상품을 줘요</span></div></div>
+  </div>
+
+  <div class="sec" id="pickSec"><h3>내 마니또 확인</h3><span class="more" id="pickCnt"></span></div>
+  <article class="card" id="pickCard">
+    <p class="cap" style="color:var(--sub)">내 이름을 적고 확인을 누르세요. 한 번 확인하면 이 폰에서는 다른 이름을 못 열어요. 총무에게는 확인했는지만 보이고, 내 마니또가 누군지는 안 보여요.</p>
+    <form class="find" id="findForm" autocomplete="off">
+      <label for="myName" class="sub-h" style="display:block;margin-top:14px">내 이름</label>
+      <div class="find-row">
+        <input id="myName" class="inp" type="text" placeholder="예: 홍길동" maxlength="20" enterkeyhint="go">
+        <button class="btn pri" id="findBtn" type="submit">확인</button>
+      </div>
+    </form>
+    <p class="err" id="err" hidden></p>
+  </article>
+
+  <p class="foot"><span class="en">TAKE A PHOTOISM · EST. 2026</span></p>
+</div>
+
+<script>
+(function(){
+  var memos=[
+    "지난 시즌 내 패스 다 받아줘서 고마워요. 올해는 골로 갚을게요.",
+    "훈련 출석률 1등 인정. 올해도 같이 뛰어요.",
+    "골대 맞힌 거 다 기억해요. 올해는 들어갑니다.",
+    "부상 없이 한 시즌 끝까지 같이 가요.",
+    "오프사이드 그만 걸리고 올해는 득점왕 가자!",
+    "네 크로스 덕에 내가 살아요. 올해도 부탁해요.",
+    "회식 때 제일 열심히 뛰는 거 다 알아요. 경기장에서도 부탁해요 ㅋㅋ",
+    "2027 목표는 무패. 너만 믿는다."
+  ];
+  var $=function(id){return document.getElementById(id);};
+  var rv=$("reveal"), rvBtn=$("rvBtn"), rvName=$("rvName"), notMe=$("notMe"), err=$("err"), myName=$("myName"), current=null;
+  function fail(m){ err.textContent=m; err.hidden=false; }
+  var API="https://verify-dash.com/manito/api/", dev=null;
+  try{ dev=localStorage.getItem("forca-manito-phone"); }catch(e){}
+  if(!/^[0-9a-f]{32}$/.test(dev||"")){
+    dev=Array.prototype.map.call(crypto.getRandomValues(new Uint8Array(16)),function(x){ return ("0"+x.toString(16)).slice(-2); }).join("");
+    try{ localStorage.setItem("forca-manito-phone",dev); }catch(e){}
+  }
+  function api(path,name){
+    return fetch(API+path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:name||"",device:dev})})
+      .then(function(r){ return r.json().then(function(d){ if(!r.ok) throw d; return d; }); });
+  }
+  function why(e){ return (e&&e.error)||"연결이 잠깐 끊겼어요. 잠시 뒤에 다시 눌러 주세요."; }
+  function show(d){
+    current=d.name; err.hidden=true; $("rvGiver").textContent=d.name;
+    var open=!!d.manito; rvName.textContent=d.manito||"";
+    rvName.hidden=!open; rvBtn.hidden=open; notMe.hidden=open; rv.hidden=false;
+  }
+  $("findForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var b=$("findBtn"), n=myName.value.trim();
+    if(!n) return fail("이름을 적어 주세요.");
+    if(b.disabled) return;
+    b.disabled=true;
+    api("find",n).then(function(d){ myName.blur(); show(d); rv.scrollIntoView({block:"start"}); },function(x){ fail(why(x)); })
+      .then(function(){ b.disabled=false; });
+  });
+  rvBtn.addEventListener("click",function(){
+    if(rvBtn.disabled) return;
+    rvBtn.disabled=true; rvBtn.textContent="확인하는 중이에요";
+    api("reveal",current).then(show,function(x){ rvBtn.textContent=why(x)+" (다시 누르기)"; }).then(function(){ rvBtn.disabled=false; });
+  });
+  notMe.addEventListener("click",function(){ rv.hidden=true; current=null; rvBtn.textContent="눌러서 확인하기"; $("pickSec").scrollIntoView({block:"start"}); });
+  api("me").then(function(d){ $("pickCnt").textContent=d.count+"명 참여"; if(d.name) show(d); },function(){});
+
+  var dd=document.getElementById("dday"), now=new Date();
+  var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var diff=Math.round((new Date(2027,0,16)-today)/86400000);
+  dd.textContent = diff>0 ? "D-"+diff : diff===0 ? "D-DAY" : "끝났어요";
+
+  var i=0, t=document.getElementById("memoText");
+  document.getElementById("nextMemo").addEventListener("click",function(){ i=(i+1)%memos.length; t.textContent=memos[i]; });
+
+  var boxes=[].slice.call(document.querySelectorAll("#checks input"));
+  var pct=document.getElementById("pct"), bar=document.getElementById("bar"),
+      wrap=document.getElementById("barWrap"), v=document.getElementById("verdict");
+  function update(){
+    var n=boxes.filter(function(b){return b.checked}).length, p=n*20;
+    pct.textContent=p+"%"; bar.style.width=p+"%"; wrap.setAttribute("aria-valuenow",p);
+    var cls="tag", txt="아직 너무 쓸모 있어요";
+    if(n>=1&&n<=2){txt="조금 더 쓸데없게!";cls="tag red";}
+    else if(n===3){txt="꽤 쓸데없어요";cls="tag";}
+    else if(n===4){txt="훌륭하게 쓸데없어요";cls="tag green";}
+    else if(n===5){txt="쓸데없는 선물 MVP 후보";cls="tag amber";}
+    v.className=cls; v.textContent=txt;
+    bar.style.background = n===5?"var(--amber)":"var(--ice)";
+  }
+  boxes.forEach(function(b){b.addEventListener("change",update)});
+  update();
+})();
+</script>
+
+</body></html>
